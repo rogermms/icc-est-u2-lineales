@@ -11,8 +11,61 @@ public class StackEjemplos {
         runEjemplo2();
         System.out.println("---------------------");
         runEjemplo3();
+        System.out.println("---------------------");
+        runEjemplo4();
     }
 
+    private void runEjemplo4() {
+        System.out.println("Ejemplo 4\t -> Validador ");
+        // (a+b) -> TRUE
+        // (a+b} -> FALSE
+        // [a+b) -> FALSE
+        // {(a) + (a+b)} -> TRUE
+        // {(a) + (a+b)] -> FALSE
+        // ([a] + {a+b}) -> TRUE
+        // ([a + {a+b}) -> FALSE
+
+        // Ejemplo prueba inicial
+        String c = "()[]";
+        // Guarda solo los simbolos de apertura, 
+        Stack<Character> stack = new Stack<>();
+
+        // Recorre toda la cadena de tipo carácter
+        // Con el c.toCharArray convierto una cadena de texto a un arreglo de caracteres
+        for (char ch : c.toCharArray()) {
+            if (ch == '(' || ch == '[' || ch == '{') {
+                // Guarda en la pila cualquier simbolo de apertura
+                stack.push(ch);
+            } else if (ch == ')' || ch == ']' || ch == '}') {
+                // Pila vacia al encontrar un cierre
+                // Cuando esta vacio, pero solo hay uno de cierre sin apertura previa
+                // -> invalido (FALSE)
+                if (stack.isEmpty()) {
+                    System.out.println("Valido -> FALSE");
+                    return;
+                }
+                // Saca la ultima apertura para comprobar si coincide con el cierre actual
+                char apt = stack.pop();
+                if ((apt == '(' && ch != ')')
+                        || (apt == '[' && ch != ']')
+                        || (apt == '{' && ch != '}')) {
+                    System.out.println("Valido -> FALSE");
+                    return;
+                }
+            }
+        }
+        // Pila vacia al acabar toda la cadena
+        // Con un condicional ternario, pregunto:
+        // Si está vacio -> SI está balanceado -> Válido (TRUE)
+        // SI está lleno -> NO está balanceado -> Inválido (FALSE)
+        System.out.println("Valido -> " + (stack.isEmpty() ? "Expresion Verdadera" : "Expresion Falsa"));
+    
+
+
+
+
+    }
+    
     private void runEjemplo3(){
         Stack<Person> stack = new Stack<>();
 
@@ -27,9 +80,13 @@ public class StackEjemplos {
         Person p = stack.pop();//Saque a Juan
         stack.pop();//Saque a Pedro
         System.out.println(stack.pop());//Muestro y saco a Ana
-        Person p2 = stack.peek();//
-        stack.push(p);
-        System.out.println("Tamanio\t" + stack.size());
+
+        Person p2 = stack.peek();// Guarda el arreglo modificado
+
+        stack.push(p); //manda el elemento Juan q se guardo en p al arreglo 
+        // p2 que tiene solo 2 pasa 3 porque 2+1(p) = 3.
+
+        System.out.println("Tamanio\t" + stack.size());//muestra el tamaño total 3.
          
 
 
