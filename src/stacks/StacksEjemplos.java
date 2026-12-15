@@ -1,11 +1,11 @@
-package Lineales;
+package stacks;
 
 import java.util.Stack;
 
 import models.Person;
 
-public class StackEjemplos {
-    public StackEjemplos(){
+public class StacksEjemplos {
+    public StacksEjemplos(){
         runEjemplo1();
         System.out.println("---------------------");
         runEjemplo2();
