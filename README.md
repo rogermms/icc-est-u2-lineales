@@ -27,7 +27,7 @@ src/
 │       ├── StacksEjercicios.java
 │       ├── StackEjercicio1.java
 │       └── ...
-└──
+└── .gitignore
 ```
 ## Demostraciones guiadas
 Implementacion de `src/stacks/demos/` coordinado por StackDemos e invocacion por medio de la App:
