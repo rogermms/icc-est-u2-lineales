@@ -21,13 +21,20 @@ src/
 │   ├── demos/
 │   │   ├── StacksDemos.java
 │   │   ├── StackDemo1.java
-│   │   └── ...
+│   │   └── StackDemo2.java
+|   |   └── StackDemo3.java
 │   └── exercises/
 │       ├── StacksEjercicios.java
 │       ├── StackEjercicio1.java
 │       └── ...
 └──
 ```
+## Demostraciones guiadas
+Implementacion de `src/stacks/demos/` coordinado por StackDemos e invocacion por medio de la App:
+**StackDemo1.java:** Validacion de Limitadores.
+**StackDemo2.java:** Inversion del orden de las palabras.
+**Stackdemo3.java:** Evaluacion de expresiones posfijas.
+**StackDemos.java:** Clase que coordina y ejecuta `run()` de cada demostracion desde un constructor.
 
 ## Componentes
 
@@ -66,3 +73,5 @@ public record Person(int id, String name, int age) {}
 ## Material de referencia
 
 - [Pilas en Java](https://pablot18.github.io/icc-mat-estructura_datos/03-data-structures/3.1.1-stacks/java/index.html)
+
+**Repositorio Personal:** https://github.com/rogermms/icc-est-u2-lineales.git
