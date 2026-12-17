@@ -26,7 +26,13 @@ src/
 │   └── exercises/
 │       ├── StacksEjercicios.java
 │       ├── StackEjercicio1.java
-│       └── ...
+│       └── StackEjercicio2.java
+│       └── StackEjercicio3.java
+│       └── StackEjercicio5.java
+│       └── StackEjercicio6.java
+│       └── StackEjercicio7.java
+│       └── StackEjercicio9.java
+|       
 └── .gitignore
 ```
 ## Demostraciones guiadas
