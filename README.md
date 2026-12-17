@@ -36,6 +36,19 @@ Implementacion de `src/stacks/demos/` coordinado por StackDemos e invocacion por
 **Stackdemo3.java:** Evaluacion de expresiones posfijas.
 **StackDemos.java:** Clase que coordina y ejecuta `run()` de cada demostracion desde un constructor.
 
+## Ejercicios Prácticos
+
+Implementaciones en src/stacks/exercises/ coordinadas por StacksEjercicios e invocadas desde App: 
+
+- ***StackEjercicio1.java**: Registro de números.
+- **StackEjercicio2.java**: Inversión de caracteres.
+- **StackEjercicio3.java**: Extracción de los últimos k elementos.
+- **StackEjercicio5.java**: Conversión decimal a binario.
+- ***StackEjercicio6.java**: Copia independiente de una pila.
+- **StackEjercicio7.java**: Eliminación de un valor.
+- **StackEjercicio9.java**: Pila con consulta del mínimo.
+- **StacksEjercicios.java**: Clase coordinadora que ejecuta run() de cada ejercicio desde su constructor.
+
 ## Componentes
 
 | Componente | Responsabilidad |

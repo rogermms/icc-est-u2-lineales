@@ -12,9 +12,11 @@ public class StacksEjercicios {
         System.out.println("-----------------------------------------------");
         new StackEjercicio5().run();
         System.out.println("-----------------------------------------------");
+        new StackEjercicio6().run();
+        System.out.println("-----------------------------------------------");
         new StackEjercicio7().run();
         System.out.println("-----------------------------------------------");
-
+        new StackEjercicio9().run();
 
     }
 }
